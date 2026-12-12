@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oled_black">#000000</color>
+    <color name="oled_surface">#0A0A0A</color>
+    <color name="oled_border">#242424</color>
+    <color name="oled_border_subtle">#1A1A1A</color>
+    <color name="nothing_red">#D71921</color>
+    <color name="status_connected">#00E676</color>
+    <color name="status_advertising">#FFAB00</color>
+    <color name="status_disconnected">#D71921</color>
+    <color name="text_primary">#F5F5F5</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="text_muted">#5A5A5E</color>
+    <color name="ripple_light">#33FFFFFF</color>
+    <color name="ripple_red">#44D71921</color>
+</resources>

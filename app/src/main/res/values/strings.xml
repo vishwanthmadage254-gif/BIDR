@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BIDR</string>
+    <string name="header_title">BIDR</string>
+    <string name="header_subtitle">BLUETOOTH HID REMOTE // ZERO-SERVER</string>
+
+    <string name="status_disconnected">DISCONNECTED</string>
+    <string name="status_advertising">ADVERTISING - PAIR FROM PC</string>
+    <string name="status_connecting">CONNECTING TO %1$s...</string>
+    <string name="status_connected">CONNECTED TO %1$s</string>
+
+    <string name="action_reconnect">RECONNECT</string>
+    <string name="action_select_pc">SELECT PC</string>
+    <string name="action_discoverable">PAIR</string>
+
+    <string name="diag_section_title">HARDWARE KEY DIAGNOSTIC</string>
+    <string name="diag_label_keycode">KEYCODE</string>
+    <string name="diag_label_scancode">SCANCODE</string>
+    <string name="diag_label_hid">HID SENT</string>
+    <string name="diag_waiting">PRESS ANY HARDWARE KEY</string>
+    <string name="diag_dash">--</string>
+    <string name="diag_not_mapped">UNMAPPED (IGNORED)</string>
+    <string name="diag_not_connected">%1$s (NOT CONNECTED)</string>
+
+    <string name="btn_left_symbol">◀</string>
+    <string name="btn_left_label">LEFT</string>
+    <string name="btn_left_code">0x50</string>
+
+    <string name="btn_space_symbol">⏯</string>
+    <string name="btn_space_label">SPACEBAR</string>
+    <string name="btn_space_sub">PLAY / PAUSE · 0x2C</string>
+
+    <string name="btn_right_symbol">▶</string>
+    <string name="btn_right_label">RIGHT</string>
+    <string name="btn_right_code">0x4F</string>
+
+    <string name="footer_mapping">VOL UP → RIGHT (0x4F)   ·   VOL DN → LEFT (0x50)\nESSENTIAL (250) → SPACE (0x2C)   ·   SCREEN AWAKE</string>
+
+    <string name="dialog_select_pc_title">SELECT PAIRED PC</string>
+    <string name="dialog_no_paired_devices">No paired Bluetooth devices found. Tap PAIR, then add \"BIDR\" from Windows Bluetooth settings.</string>
+    <string name="dialog_cancel">CANCEL</string>
+    <string name="toast_permissions_required">Bluetooth Connect &amp; Advertise permissions are required for HID keyboard mode.</string>
+    <string name="toast_bluetooth_unsupported">Bluetooth is not supported on this device.</string>
+    <string name="toast_no_saved_host">No saved PC host yet. Select a paired PC.</string>
+</resources>
